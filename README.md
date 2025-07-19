@@ -1,10 +1,10 @@
 # 📝 Pannonians Blog – Nuxt blog aplikacija
 
-Ovo je jednostavna blog aplikacija napravljena u **Vue 3 / Nuxt 4** kao deo zadatka za poziciju **JS Vue (NuxtJS) developera** u firmi **Pannonians DOO**.
+Ovo je jednostavna blog aplikacija napravljena u **Vue 3 / Nuxt 4** kao deo zadatka za poziciju **JS Vue (NuxtJS) developera** u firmi.
 
 Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typicode.com/) za prikaz blog postova. Omogućava prikaz najnovijih postova, pojedinačnih blog članaka, navigaciju između stranica i izolovano testiranje komponenti uz pomoć Storybook-a.
 
-🎥 **Demo**: [YouTube Demo]()
+🎥 **Demo**: [YouTube Demo](https://www.youtube.com/watch?v=ipr_v7qktC4&ab_channel=%D0%A0%D0%B0%D0%B4%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%9C%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B)
 
 ---
 
