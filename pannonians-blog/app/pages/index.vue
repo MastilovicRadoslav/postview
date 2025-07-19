@@ -1,18 +1,20 @@
-<!-- pages/index.vue -->
 <template>
   <div class="container">
     <h1>Latest Posts</h1>
-    <div v-for="post in posts" :key="post.id" class="post-card">
-      <h2>{{ post.title }}</h2>
-      <p>
-        {{ post.body.slice(0, 30) }}...
-        <NuxtLink :to="`/posts/${post.id}`">read more</NuxtLink>
-      </p>
-    </div>
+    <PostCard
+      v-for="post in posts"
+      :key="post.id"
+      :id="post.id"
+      :title="post.title"
+      :body="post.body"
+    />
   </div>
 </template>
 
 <script setup>
+import { usePostStore } from '@/stores/posts'
+import PostCard from '@/components/PostCard.vue'
+
 const postStore = usePostStore()
 await postStore.fetchPosts()
 const posts = postStore.posts
@@ -33,37 +35,4 @@ h1 {
   text-align: center;
   color: #333;
 }
-
-.post-card {
-  background-color: white;
-  padding: 20px;
-  border-radius: 12px;
-  margin-bottom: 20px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  transition: transform 0.2s ease;
-}
-
-.post-card:hover {
-  transform: scale(1.01);
-}
-
-.post-card h2 {
-  margin-bottom: 8px;
-  color: #2c3e50;
-}
-
-.post-card p {
-  color: #666;
-}
-
-a {
-  color: #0070f3;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-a:hover {
-  text-decoration: underline;
-}
 </style>
-
