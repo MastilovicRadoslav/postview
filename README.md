@@ -1,28 +1,24 @@
-# 📝 Pannonians Blog – Nuxt blog aplikacija
+# Pannonians Blog - Nuxt blog aplikacija
 
-Ovo je jednostavna blog aplikacija napravljena u **Vue 3 / Nuxt 4** kao deo zadatka za poziciju **JS Vue (NuxtJS) developera** u firmi.
+Ovo je jednostavna blog aplikacija napravljena u Vue 3 / Nuxt 4 kao deo zadatka za poziciju JS Vue (NuxtJS) developera u firmi.
 
-Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typicode.com/) za prikaz blog postova. Omogućava prikaz najnovijih postova, pojedinačnih blog članaka, navigaciju između stranica i izolovano testiranje komponenti uz pomoć Storybook-a.
+Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typicode.com/) za prikaz blog postova. Omogućava prikaz najnovijih postova, pojedinačnih blog članaka, navigaciju između stranica i testiranje komponenti u Storybook-u.
 
-🎥 **Demo**: [YouTube Demo](https://www.youtube.com/watch?v=ipr_v7qktC4&ab_channel=%D0%A0%D0%B0%D0%B4%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%9C%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B)
+Demo: [YouTube Demo](https://www.youtube.com/watch?v=ipr_v7qktC4&ab_channel=%D0%A0%D0%B0%D0%B4%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%9C%D0%B0%D1%81%D1%82%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B)
 
----
+## Funkcionalnosti
 
-## 🚀 Funkcionalnosti
+- Korišćenje Nuxt 4, Vue 3, Vite
+- Pinia za upravljanje stanjem (state management)
+- Dohvata 20 najnovijih postova sa JSONPlaceholder API-ja
+- Početna stranica prikazuje naslov i prvih 30 karaktera sadržaja posta + "read more" link
+- "Read more" vodi na posebnu stranicu sa celim člankom
+- Pojedinačna stranica omogućava direktan pristup putem URL-a (SSR podržan)
+- Dugme/link za povratak na početnu stranicu
+- Stilizacija pomoću običnog CSS-a (bez SCSS-a)
+- (Opciono) Storybook za testiranje komponenti sa mock podacima
 
-- ✅ Korišćenje **Nuxt 4**, **Vue 3**, **Vite**
-- ✅ **Pinia** za upravljanje stanjem (state management)
-- ✅ Dohvata **20 najnovijih postova** sa JSONPlaceholder API-ja
-- ✅ Početna stranica prikazuje naslov i prvih 30 karaktera sadržaja posta + “read more” link
-- ✅ “Read more” vodi na posebnu stranicu sa celim člankom
-- ✅ Pojedinačna stranica omogućava direktan pristup putem URL-a (SSR podržan)
-- ✅ Dugme/link za povratak na početnu stranicu
-- ✅ Stilizacija pomoću običnog CSS-a (bez SCSS-a)
-- ✅ (Opciono) **Storybook** za izolovano testiranje komponenti sa mock podacima
-
----
-
-## 🧱 Korišćene tehnologije
+## Korišćene tehnologije
 
 - [Nuxt 4](https://nuxt.com/)
 - [Vue 3](https://vuejs.org/)
@@ -32,9 +28,7 @@ Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typ
 - [Storybook](https://storybook.js.org/)
 - [JSONPlaceholder API](https://jsonplaceholder.typicode.com/)
 
----
-
-## 📁 Struktura projekta
+## Struktura projekta
 
 ```
 ├ app/
@@ -45,9 +39,8 @@ Aplikacija koristi REST API servis [JSONPlaceholder](https://jsonplaceholder.typ
 ├── app.vue           # Glavni vue fajl
 ├ .storybook/       # Konfiguracija za Storybook (main, preview)
 ```
----
 
-## 📦 Pokretanje aplikacije lokalno
+## Pokretanje aplikacije lokalno
 
 ```bash
 # Instalacija zavisnosti
@@ -57,7 +50,7 @@ npm install
 npm run dev
 ```
 
-📖 Pokretanje Storybook-a (opciono)
+Pokretanje Storybook-a (opciono)
 
 ```bash
 npm run storybook
@@ -65,32 +58,24 @@ npm run storybook
 
 Testirane komponente u Storybook-u:
 
-- **PostCard** – prikaz skraćenog posta (excerpt)
-- **FullPost** – prikaz celog posta (details)
+- PostCard - prikaz skraćenog posta (excerpt)
+- FullPost - prikaz celog posta (details)
 
----
+## API koji se koristi
 
-## 🌐 API koji se koristi
+JSONPlaceholder - fiktivni REST API za testiranje
 
-**JSONPlaceholder** – fiktivni REST API za testiranje
+## Napomena
 
----
-
-## 📄 Napomena
-
-- Podaci se keširaju uz pomoć **Pinia** – postovi se fetchuju samo prilikom prvog učitavanja
+- Podaci se keširaju uz pomoć Pinia - postovi se fetchuju samo prilikom prvog učitavanja
 - Komponente su testabilne i organizovane u skladu sa Nuxt konvencijama
 - Aplikacija je rađena prema zadatim uputstvima konkursa
 
----
+## Autor
 
-## 👤 Autor
+Radoslav  
+Zadatak za konkursnu poziciju u firmi Pannonians DOO
 
-**Radoslav**  
-Zadatak za konkursnu poziciju u firmi **Pannonians DOO**
-
----
-
-## 📎 Licenca
+## Licenca
 
 Projekat je izrađen u edukativne i evaluacione svrhe.
